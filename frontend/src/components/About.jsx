@@ -51,7 +51,7 @@ const About = () => {
       year: "2023 - 2027",
       degree: "B.E. Computer Science and Engineering",
       institution: "PSN College Of Engineering and Technology, Tirunelveli",
-      score: "CGPA: 6.1 / 10",
+      score: "CGPA: 7.3 / 10",
     },
     {
       year: "2021 - 2023",
