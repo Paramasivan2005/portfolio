@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { FaCode } from "react-icons/fa";
+import { FaCode, FaCloud, FaBrain } from "react-icons/fa";
 import { RiComputerLine } from "react-icons/ri";
 import { GiServerRack } from "react-icons/gi";
 import { FaDatabase } from "react-icons/fa";
@@ -29,6 +29,14 @@ import github from "../assets/github.png";
 import vscode from "../assets/vscode.png";
 import render from "../assets/render.png";
 import postman from "../assets/postman.webp";
+import typescript from "../assets/typescript.png";
+import aws from "../assets/amazon-web-services.jpg";
+import docker from "../assets/docker.png";
+import cicd from "../assets/cicd.png";
+import ai from "../assets/ai_fundamental.png";
+import rag from "../assets/rag.jfif";
+import embedding from "../assets/embedding.jfif";
+import vectordb from "../assets/vectordb.png";
 
 const Skills = () => {
   const containerVariants = {
@@ -131,6 +139,19 @@ const Skills = () => {
             >
               <img src={js} alt="js" className="w-20 h-20 object-contain" />
               <p className="py-1 text-sm font-semibold">Javascript</p>
+            </motion.div>
+
+            <motion.div
+              variants={itemVariants}
+              whileHover={{ scale: 1.05, y: -5 }}
+              className="dark:bg-gray-800 dark:text-white dark:shadow-gray-700 w-32 h-32 bg-white shadow-2xl hover:drop-shadow-2xl hover:scale-105 duration-300  rounded-2xl p-4 flex flex-col items-center justify-between"
+            >
+              <img
+                src={typescript}
+                alt="typescript"
+                className="w-20 h-20 object-contain"
+              />
+              <p className="py-1 text-sm font-semibold">Typescript</p>
             </motion.div>
 
             <motion.div
@@ -244,10 +265,10 @@ const Skills = () => {
           </motion.div>
         </motion.div>
         {/* combined div */}
-        <div className="flex flex-col lg:flex-row gap-8 w-9/10 mx-auto my-10">
+        <div className="flex flex-col lg:flex-row items-stretch gap-8 w-9/10 mx-auto my-10">
           {/* Database Section */}
           <motion.div
-            className="flex-1 flex flex-col items-center gap-3"
+            className="flex-1 min-w-0 flex flex-col items-center gap-3"
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
@@ -295,7 +316,7 @@ const Skills = () => {
 
           {/* Programming Language Section */}
           <motion.div
-            className="lg:w-[320px] flex flex-col items-center gap-3"
+            className="flex-1 min-w-0 flex flex-col items-center gap-3"
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
@@ -307,7 +328,7 @@ const Skills = () => {
             </h1>
 
             <motion.div
-              className="w-full border-2 dark:border-yellow-400 border-yellow-500 rounded-xl flex justify-center p-8"
+              className="w-full h-full border-2 dark:border-yellow-400 border-yellow-500 rounded-xl flex flex-wrap justify-center items-center gap-4 p-6"
               variants={containerVariants}
               initial="hidden"
               whileInView="visible"
@@ -327,9 +348,152 @@ const Skills = () => {
                   Python(Basics)
                 </p>
               </motion.div>
+
+              <motion.div
+                variants={itemVariants}
+                whileHover={{ scale: 1.05, y: -5 }}
+                className="dark:bg-gray-800 dark:text-white dark:shadow-gray-700 w-32 h-32 bg-white shadow-2xl hover:shadow-xl hover:drop-shadow-2xl hover:scale-105 duration-300 rounded-2xl p-4 flex flex-col items-center justify-between"
+              >
+                <img
+                  src={js}
+                  alt="javascript"
+                  className="w-20 h-20 object-contain"
+                />
+                <p className="text-sm font-medium text-center">Javascript</p>
+              </motion.div>
+
+              <motion.div
+                variants={itemVariants}
+                whileHover={{ scale: 1.05, y: -5 }}
+                className="dark:bg-gray-800 dark:text-white dark:shadow-gray-700 w-32 h-32 bg-white shadow-2xl hover:shadow-xl hover:drop-shadow-2xl hover:scale-105 duration-300 rounded-2xl p-4 flex flex-col items-center justify-between"
+              >
+                <img
+                  src={typescript}
+                  alt="typescript"
+                  className="w-20 h-20 object-contain"
+                />
+                <p className="text-sm font-medium text-center">Typescript</p>
+              </motion.div>
             </motion.div>
           </motion.div>
         </div>
+
+        {/* Cloud & DevOps */}
+        <motion.div
+          className="flex flex-col gap-2 items-center my-10"
+          initial={{ opacity: 0, y: 50 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.7 }}
+        >
+          <h1 className="flex items-center gap-2 text-2xl poppins font-semibold dark:text-white">
+            <FaCloud className="text-3xl text-indigo-500" /> Cloud & DevOps
+          </h1>
+
+          <motion.div
+            className="w-9/10 dark:border-indigo-400 border-indigo-500 border-2 rounded-xl flex flex-wrap gap-4 px-5 py-10 justify-around"
+            variants={containerVariants}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+          >
+            <motion.div
+              variants={itemVariants}
+              whileHover={{ scale: 1.05, y: -5 }}
+              className="dark:bg-gray-800 dark:text-white dark:shadow-gray-700 w-32 h-32 bg-white shadow-2xl hover:drop-shadow-2xl hover:scale-105 duration-300  rounded-2xl p-4 flex flex-col items-center justify-between"
+            >
+              <img src={aws} alt="aws" className="w-20 h-20 object-contain" />
+              <p className="py-1  text-sm font-medium">AWS</p>
+            </motion.div>
+
+            <motion.div
+              variants={itemVariants}
+              whileHover={{ scale: 1.05, y: -5 }}
+              className="dark:bg-gray-800 dark:text-white dark:shadow-gray-700 w-32 h-32 bg-white shadow-2xl hover:drop-shadow-2xl hover:scale-105 duration-300  rounded-2xl p-4 flex flex-col items-center justify-between"
+            >
+              <img
+                src={docker}
+                alt="docker"
+                className="w-20 h-20 object-contain"
+              />
+              <p className="py-1  text-sm font-semibold">Docker</p>
+            </motion.div>
+
+            <motion.div
+              variants={itemVariants}
+              whileHover={{ scale: 1.05, y: -5 }}
+              className="dark:bg-gray-800 dark:text-white dark:shadow-gray-700 w-32 h-32 bg-white shadow-2xl hover:drop-shadow-2xl hover:scale-105 duration-300  rounded-2xl p-4 flex flex-col items-center justify-between"
+            >
+              <img src={cicd} alt="cicd" className="w-20 h-20 object-contain" />
+              <p className="py-1  text-sm font-semibold">CICD</p>
+            </motion.div>
+          </motion.div>
+        </motion.div>
+
+        {/* AI Engineering */}
+        <motion.div
+          className="flex flex-col gap-2 items-center my-10"
+          initial={{ opacity: 0, y: 50 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.7 }}
+        >
+          <h1 className="flex items-center gap-2 text-2xl poppins font-semibold dark:text-white">
+            <FaBrain className="text-3xl text-indigo-500" /> AI Engineering
+          </h1>
+
+          <motion.div
+            className="w-9/10 dark:border-indigo-400 border-indigo-500 border-2 rounded-xl flex flex-wrap gap-4 px-5 py-10 justify-around"
+            variants={containerVariants}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+          >
+            <motion.div
+              variants={itemVariants}
+              whileHover={{ scale: 1.05, y: -5 }}
+              className="dark:bg-gray-800 dark:text-white dark:shadow-gray-700 w-32 h-32 bg-white shadow-2xl hover:drop-shadow-2xl hover:scale-105 duration-300  rounded-2xl p-4 flex flex-col items-center justify-between"
+            >
+              <img src={ai} alt="ai" className="w-20 h-20 object-contain" />
+              <p className="py-1  text-sm font-medium">Fundamentals</p>
+            </motion.div>
+
+            <motion.div
+              variants={itemVariants}
+              whileHover={{ scale: 1.05, y: -5 }}
+              className="dark:bg-gray-800 dark:text-white dark:shadow-gray-700 w-32 h-32 bg-white shadow-2xl hover:drop-shadow-2xl hover:scale-105 duration-300  rounded-2xl p-4 flex flex-col items-center justify-between"
+            >
+              <img src={rag} alt="rag" className="w-20 h-20 object-contain" />
+              <p className="py-1  text-sm font-semibold">RAG</p>
+            </motion.div>
+
+            <motion.div
+              variants={itemVariants}
+              whileHover={{ scale: 1.05, y: -5 }}
+              className="dark:bg-gray-800 dark:text-white dark:shadow-gray-700 w-32 h-32 bg-white shadow-2xl hover:drop-shadow-2xl hover:scale-105 duration-300  rounded-2xl p-4 flex flex-col items-center justify-between"
+            >
+              <img
+                src={embedding}
+                alt="embedding"
+                className="w-20 h-20 object-contain"
+              />
+              <p className="py-1  text-sm font-semibold">Embedding</p>
+            </motion.div>
+
+            <motion.div
+              variants={itemVariants}
+              whileHover={{ scale: 1.05, y: -5 }}
+              className="dark:bg-gray-800 dark:text-white dark:shadow-gray-700 w-32 h-32 bg-white shadow-2xl hover:drop-shadow-2xl hover:scale-105 duration-300  rounded-2xl p-4 flex flex-col items-center justify-between"
+            >
+              <img
+                src={vectordb}
+                alt="vectordb"
+                className="w-20 h-20 object-contain"
+              />
+              <p className="py-1  text-sm font-semibold">VectorDB</p>
+            </motion.div>
+          </motion.div>
+        </motion.div>
 
         {/* deployment section */}
 
