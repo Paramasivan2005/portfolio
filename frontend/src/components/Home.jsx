@@ -13,9 +13,13 @@ const Home = () => {
     link.click();
     document.body.removeChild(link);
   };
+
   return (
-    <div id="home" className="py-10 scroll-mt-24">
-      {/* its contain img and one paragraph */}
+    <div
+      id="home"
+      className="min-h-screen w-full flex flex-col justify-center py-10 scroll-mt-24"
+    >
+      {/* Profile Image */}
       <motion.div
         initial={{ opacity: 0, scale: 0.7 }}
         animate={{ opacity: 1, scale: 1 }}
@@ -25,10 +29,12 @@ const Home = () => {
           <img
             src={profile}
             alt="profile"
-            className="w-full h-full rounded-xl  object-fill drop-shadow-2xl"
+            className="w-full h-full rounded-xl object-fill drop-shadow-2xl"
           />
         </div>
       </motion.div>
+
+      {/* Introduction */}
       <motion.div
         initial={{ opacity: 0, y: -40 }}
         animate={{ opacity: 1, y: 0 }}
@@ -41,22 +47,25 @@ const Home = () => {
           <p className="mx-auto text-lg md:text-xl paragraph dark:text-white">
             Hi! I'm Paramasivan 👋
           </p>
+
           <h1 className="mx-auto paragraph text-2xl md:text-4xl capitalize pt-1 dark:text-white">
-            <center> Full Stack Web Developer</center>
+            <center>Full Stack Developer</center>
             Building modern and scalable web applications.
           </h1>
+
           <p className="mx-auto pt-1 text-slate-600 dark:text-gray-300">
             <center>
-              I'm a final-year Computer Science student passionate about
-              building responsive, user-friendly, and secure web applications. I
-              enjoy working with React, Node.js, Express, PostgreSQL, and
-              continuously learning new technologies to solve real-world
-              problems.
+              I'm a Computer Science engineering student and aspiring Software
+              Developer passionate about building responsive, user-friendly, and
+              scalable applications. I work with React, TypeScript, Node.js,
+              Express, and PostgreSQL, while exploring AI integration, cloud
+              technologies, and modern development practices.
             </center>
           </p>
         </div>
       </motion.div>
-      {/* buttons */}
+
+      {/* Buttons */}
       <motion.div
         initial={{ opacity: 0, y: 30 }}
         animate={{ opacity: 1, y: 0 }}
@@ -73,6 +82,7 @@ const Home = () => {
             connect with me
             <FaArrowRight />
           </a>
+
           <button
             onClick={downloadResume}
             className="poppins capitalize flex items-center gap-3 px-5 py-2 rounded-3xl text-white bg-black cursor-pointer hover:scale-105 duration-300 dark:bg-white dark:text-black"
