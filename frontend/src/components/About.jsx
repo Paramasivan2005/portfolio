@@ -60,6 +60,7 @@ const About = () => {
       score: "Percentage: 74%",
     },
   ];
+
   return (
     <div
       id="about"
@@ -78,10 +79,10 @@ const About = () => {
           <img src={profile} alt="profile" className="shadow-lg rounded-lg" />
           <div className="backdrop-blur-xl rounded-lg px-3 md:px-5 py-3 flex flex-col absolute -bottom-8 left-5 md:left-0 lg:left-3">
             <p className="text-white font-bold md:text-sm text-xs">
-              Final year CSE Student
+              Full Stack Developer
             </p>
             <p className="text-purple-600 font-bold capitalize md:text-sm text-xs">
-              open to internship opportunities
+              Open to opportunities
             </p>
           </div>
         </motion.div>
@@ -104,6 +105,7 @@ const About = () => {
             <CiUser className="text-normal font-bold text-purple-600 my-auto" />
             About me
           </motion.h1>
+
           <motion.h1
             variants={fadeUp}
             initial="hidden"
@@ -114,6 +116,7 @@ const About = () => {
           >
             Get to know me
           </motion.h1>
+
           <motion.p
             variants={fadeUp}
             initial="hidden"
@@ -122,15 +125,19 @@ const About = () => {
             transition={{ delay: 0.4 }}
             className="inter text-slate-800 dark:text-gray-300"
           >
-            I’m a final-year Computer Science and Engineering student passionate
-            about building clean, responsive web applications and solving
-            real-world problems through code. I’ve solved 15+ LeetCode problems
-            and 30+ HackerRank challenges, and I’m currently strengthening my
-            skills in Data Structures and Algorithms while exploring React and
-            backend development. I enjoy turning ideas into practical projects
-            and I’m actively looking for opportunities to grow as a developer
-            and contribute to real-world applications.
+            I'm a Computer Science and Engineering student with a strong
+            interest in Full Stack Development and building real-world software
+            applications. I have hands-on experience working with React,
+            JavaScript, TypeScript, Node.js, Express, and PostgreSQL, along with
+            developing REST APIs, implementing authentication, and managing
+            databases. I'm also familiar with Docker, CI/CD practices, and AWS
+            services, and continuously exploring AI integration and modern
+            application development. I enjoy learning new technologies, solving
+            development challenges, and transforming ideas into practical,
+            scalable applications. I'm actively seeking opportunities to
+            contribute my skills and grow as a Software Developer.
           </motion.p>
+
           <div className="pt-5 flex items-center gap-3 mb-8 text-indigo-600">
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -153,7 +160,7 @@ const About = () => {
           </div>
 
           {/* Timeline Wrapper */}
-          <div className="relative border-l border-slate-200 dark:border-gray-700 ml-20 md:ml-32  pl-10 md:pl-12 space-y-12">
+          <div className="relative border-l border-slate-200 dark:border-gray-700 ml-20 md:ml-32 pl-10 md:pl-12 space-y-12">
             {educationData.map((item, index) => (
               <motion.div
                 key={index}
@@ -169,7 +176,7 @@ const About = () => {
                 {/* Timeline Dot */}
                 <div className="dark:border-gray-900 dark:ring-indigo-900 absolute -left-13.25 top-1.5 bg-indigo-600 rounded-full w-3 h-3 border-4 border-white ring-4 ring-indigo-100 transition-all group-hover:scale-110" />
 
-                {/* Year Label (Positioned absolutely to the left of the timeline line) */}
+                {/* Year Label */}
                 <div className="absolute -left-44 top-0.5 w-28 text-right text-indigo-400 font-semibold text-sm">
                   {item.year}
                 </div>
